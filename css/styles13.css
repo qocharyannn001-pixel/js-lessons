@@ -1,0 +1,15 @@
+#intersting {
+    justify-content: space-around;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+}
+.badBoy {
+    text-align: center;
+}
+
+.switch {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}

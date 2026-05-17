@@ -1,0 +1,76 @@
+#panorama {
+    background: rgb(255, 180, 51);
+    height: 350px;
+    font-size: 20px;
+    margin-top: 20px;
+}
+.room {
+    color: white;
+}
+#vtang {
+    float: right;
+    width: 300px;
+}
+
+
+#worldYours {
+    margin: 0px auto;
+    width: 900px;
+}
+
+#thuggin {
+    float: left;
+    width: 450px;
+    margin-top: 20px;
+}
+
+.gta {
+    border-radius: 15px;
+    width: 100px;
+    background: white;
+    padding: 7px;
+    margin: 0px;
+}
+.tun {
+    background: rgb(255, 169, 20);
+    border-radius: 15px;
+    width: 100px;
+    padding: 7px;
+    margin: 0px;
+}
+
+.water {
+    color: rgb(255, 169, 20);
+    
+}
+
+
+
+.never {
+    border-radius: 15px;
+    padding: 7px;
+    width: 100px;
+    background: rgb(255, 169, 20);
+    border: 0px;
+    margin-bottom: 10px;
+}
+
+.erg {
+    color: white;
+}
+
+.flesh {
+    width: 270px;
+    float: left;
+    margin-right: 20px;
+    border: 3px solid whitesmoke;
+    border-radius: 15px ;
+    text-align: center;
+}
+
+#rafo {
+    width: 900px; 
+    margin: 0px auto;
+    margin-top: 30px;
+    
+}

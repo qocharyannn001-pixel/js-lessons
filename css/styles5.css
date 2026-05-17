@@ -1,0 +1,27 @@
+#ando {
+    background: rgb(222, 222, 222);
+   
+    height: 260px;
+    
+}
+
+#qatar {
+    margin-top: 50px;
+    margin: 0px auto;
+    width: 900px;
+    padding: 50px;
+    padding-left: 20px;
+    
+}
+.dom {
+    float: left;
+}
+
+.nstaran {
+    float: right;
+}
+
+.tnak {
+    margin: 0px auto;
+    width: 500px;
+}

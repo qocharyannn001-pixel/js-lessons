@@ -1,0 +1,77 @@
+ .newYork {
+    height: 40px;
+    background: rgb(0, 217, 255);
+ }
+
+ .newYork h2 {
+    text-align: center;
+    color: white;
+    padding-top: 8px;
+ }
+
+ .step {
+    width: 600px;
+    height: 250px;
+    background: rgb(255, 0, 157);
+    padding: 10px;
+ }
+
+ .step h2 {
+    color: white;
+    text-align: center;
+ }
+
+ .france {
+    background: greenyellow;
+    width: 600px;
+    height: 300px;
+    padding: 10px;
+ }
+
+ .france h2 {
+    text-align: center;
+    color: white;
+ }
+
+ .italy {
+    background: rgb(255, 94, 0);
+    width: 900px;
+    height: 400px;
+    padding: 10px;
+ }
+
+ .italy h2 {
+    text-align: center;
+    color: white;
+ }
+
+ .germany {
+    background: gray;
+    width: 900px;
+    height: 150px;
+    padding: 10px;
+    
+ }
+
+ .germany h2 {
+    text-align: center;
+    color: white;
+ }
+
+ .perfect {
+    display: flex;
+    flex-direction: column;
+    padding: 10px;
+ }
+
+ .snow {
+    display: flex;
+    flex-direction: column;
+ }
+
+
+ .never {
+    display: flex;
+    justify-content: space-between;
+ }
+ 

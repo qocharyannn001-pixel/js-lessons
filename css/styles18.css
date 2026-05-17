@@ -1,0 +1,17 @@
+body {
+    background: rgb(242, 210, 167);
+}
+
+#goodby {
+    display: flex;
+    height: 800px;
+    width: 600px;
+    justify-content: space-around;
+
+}
+
+.small {
+    display: flex;
+    width: 700px;
+    flex-wrap: wrap;
+}

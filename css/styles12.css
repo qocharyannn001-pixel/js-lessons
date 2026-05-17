@@ -1,0 +1,48 @@
+body {
+    background:#FBF4EF ;
+}
+
+#grape {
+    background: white;
+    height: 60px;
+}
+
+.supbar {
+    display: inline-block;
+    vertical-align: middle;
+    text-align: center; 
+    width: 700px;
+}
+
+.supbar a {
+    text-decoration: none;
+    color: black;
+    padding: 8px;
+
+}
+.waka {
+    display: inline-block;
+    vertical-align: middle;
+    width: 250px;
+    margin-top: 12px;
+}
+
+.lost {
+    background: #1876CF;
+    color: white;
+    display: inline-block;
+    vertical-align: middle;
+    width: 150px;
+    border-radius: 7px;
+    border: 0px;
+    height: 30px;
+}
+
+.tolya {
+    width: 1200px;
+    margin: 0px auto;
+}
+
+.lost:hover {
+    background: black;
+}

@@ -1,0 +1,118 @@
+.winter {
+    background: black;
+    height: 100px;
+}
+
+.moon {
+    color: white;
+    margin: 0px auto;
+    width: 900px;
+}
+
+.elf {
+    font-size: 40px;
+    width: 100px ;
+    float: left;
+    margin-top: 22px;
+  }
+
+.summer {
+    margin: 0px auto;
+    width: 900px;
+    line-height: 0.5;
+    height: 60px;
+    text-align: left;
+}
+
+.banan {
+    color: orange;
+    padding-left: 5px;
+}
+
+
+#grape {
+    color: white;
+    padding: 5px;
+}
+
+body {
+    background: url("../nkarr/kanachi.png") no-repeat ; 
+    background-size: cover;
+}
+
+.strawberry {
+    float: right;
+    width: 600px;
+    margin-top: 40px;
+    font-size: 18px;
+}
+
+.strawberry a {
+    padding: 10px;
+    color: white;
+    text-transform: uppercase;  
+    text-decoration: none;  
+}
+
+#mango {
+    background: rgba(0, 0, 0, 0.704);
+    width: 900px;
+    height: 250px;
+    margin: 0px auto;
+}
+
+.newYork {
+    color: white;
+    padding-left: 10px;
+    width: 600px;
+}
+
+.brabuz {
+    background-image: url(../nkarr/mayramut.jpg) no-repeat;
+    background-size: cover;
+}
+
+#pitbul {
+    background: rgba(0, 0, 0, 0.704);
+    width: 900px;
+    height: 250px;
+    margin: 0px auto;
+}
+
+span {
+    color: orange;
+}
+
+#armani {
+    background: rgba(0, 0, 0, 0.59);
+    margin: 0px auto;
+    width: 900px;
+}
+
+#gndak {
+    float: left;
+}
+
+#multik {
+    float: left;
+    padding: 26px;
+    margin-bottom: 5px;
+}
+
+.shnik {
+    background: rgba(0, 0, 0, 0.773);
+    padding: 5px;
+    color: white;
+    float: right;
+    margin-right: 30px;
+}
+
+#kartol {
+    float: left;
+    padding: 20px;   
+}
+
+#luys {
+    float: left;
+}
+

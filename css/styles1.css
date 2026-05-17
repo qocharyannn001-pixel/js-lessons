@@ -1,0 +1,17 @@
+label {
+    color: blueviolet;
+}
+
+input {
+   color: blue;
+}
+
+h2 {
+   font-size: 18px;
+}
+
+button {
+    background: green;
+    color: white;
+} 
+

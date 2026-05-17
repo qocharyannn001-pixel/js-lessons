@@ -1,0 +1,38 @@
+body {
+    background:#FBF4EF ;
+}
+
+#hugo {
+    background: white;
+    height: 60px;
+}
+
+.dejavoo {
+    display: inline-block;
+    text-align: right;
+    width: 1040px;
+    vertical-align: top;
+    line-height: 65px;
+}
+
+.dejavoo a {
+    text-decoration: none;
+    color: black;
+    padding: 8px;
+}
+
+
+
+#br {
+    width: 1200px;
+    margin: 0px auto;
+}
+
+img {
+    display: inline-block;
+}
+
+
+
+
+

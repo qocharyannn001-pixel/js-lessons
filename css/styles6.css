@@ -1,0 +1,68 @@
+.centerMe  {
+    width: 300px;
+    margin: 0px auto;
+    text-align: center;
+    padding-right: 10px;
+    
+}
+div p :hover {
+    color: orange;
+}
+
+.intires {
+    color: rgb(133, 131, 131);
+}
+
+.gol {
+    color: rgb(255, 115, 0);
+    font-size: 20px;
+}
+
+.shenq {
+    font-size: 30px;
+}
+
+.love {
+    border-radius: 5px;
+    width: 80px;
+    height: 40px;
+    background: white;
+}
+
+#rap {
+  
+    margin: 0px auto;
+    width: 800px;
+    
+}
+
+.moon {
+    float: left;
+   width: 200px;
+}
+
+.thug {
+    float: left;
+    margin: 0px auto;
+    width: 600px;
+   
+}
+
+.bomb {
+   width: 1000px;
+    float: left;
+   
+}
+#choreq {
+    padding-right: 25px;
+    float: left;
+}
+#ireq {
+    padding-right: 25px;
+    float: left;
+}
+
+#erku {
+    padding-right: 25px;
+    float: left;
+}

@@ -1,0 +1,50 @@
+#snap {
+    margin: 15px;
+}
+
+.children {
+    width: 330px;
+    margin: 15px;
+}
+
+.stop button {
+    background: rgb(98, 98, 98);
+    color: white;
+    border-radius: 5px;
+    border: 0px;
+    width: 70px;
+}
+
+.stop {
+    padding-left: 15px
+}
+
+.niva {
+    padding-left: 15px;
+}
+
+.sevan {
+    color: rgb(166, 166, 166);
+    padding-left: 15px;
+}
+
+.standart {
+    padding-left: 15px;
+}
+
+.standart:hover {
+    color: rgb(30, 30, 255);
+}
+
+#glavni {
+    display: flex;
+    width: 1200px;
+    flex-direction: row;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+}
+
+#scream {
+    width: 1200px;
+    margin: 0px auto;
+}

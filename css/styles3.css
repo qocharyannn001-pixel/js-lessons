@@ -1,0 +1,58 @@
+#special {
+    color: gray;
+}
+.moon {
+    background: rgb(244, 242, 242);
+    width: 350px ;
+    height: 350px;
+    float: left;
+    margin: 0px auto;
+}
+span{
+    float: left;
+}
+
+#interest {
+    color: grey;
+}
+
+#visual {
+    background: rgb(84, 84, 84);
+    width: 350px;
+    height: 350px;
+}
+
+.maqrel {
+    clear: both;
+}
+
+.textWritter {
+    padding: 20px;
+}
+
+.room {
+    width: 600px;
+    margin: 0px auto;
+}
+
+.xachapuri {
+    width: 150px;
+    float: left;
+    padding: 25px;
+}
+
+.papa {
+    width: 700px;
+    margin: 0px auto; 
+}
+
+.shnik{
+   color: white;
+}
+
+.vraz {
+    border-radius: 15px;
+   padding: 0%;
+    width: 120px;
+    height: 30px;
+}

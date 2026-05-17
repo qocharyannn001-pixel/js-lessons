@@ -1,0 +1,28 @@
+.something {
+    background: rgb(232, 236, 237);
+    width: 250px;
+    height: 300px;
+}
+
+#breakfast {
+    text-align: center;
+    padding-top: 15px;
+}
+
+.interes {
+   text-align: center;
+}
+
+.something:hover {
+    background: rgb(255, 124, 1);
+}
+
+#dialog {
+    display: flex;
+    justify-content: space-around;
+}
+
+#atec {
+    width: 1100px;
+    margin: 0px auto;
+}

@@ -1,0 +1,50 @@
+ .international {
+    width: 1200px;
+    height: 600px;
+    background: rgb(163, 163, 163);
+    margin: 0px auto;
+    display: flex;
+    justify-content: space-around;
+    padding: 10px;
+ }
+
+ .control {
+    background: red;
+    width: 500px;
+    height: 580px;
+ }
+
+ .control h2 {
+    color: white;
+    text-align: center;
+ }
+
+ .ronaldo {
+    background: greenyellow;
+    width: 600px;
+    height: 200px;
+ }
+
+ .ronaldo h2 {
+    color: white;
+    text-align: center;
+ }
+
+ .psg {
+    width: 600px;
+    height: 330px;
+    background: rgb(255, 0, 179);
+ }
+
+ .psg h2 {
+    color: white;
+    text-align: center;
+ }
+
+ .madrid {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 580px;
+ }
+ 

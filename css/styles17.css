@@ -1,0 +1,16 @@
+.shorer {
+    text-align: center;
+}
+
+.control img {
+    width: 222px;
+}
+
+#papa {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    width: 80%;
+    justify-content: space-around;
+    margin: 0px auto;
+}
